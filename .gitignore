@@ -4,6 +4,8 @@
 !Zomato_Restauran_Dataset.csv
 # ...e a tabela da t-Student usada na Questão 6 da Parte 2
 !tabela_t_student.csv
+# ...e a tabela da normal usada na Questão 5 da Parte 2
+!tabela_normal.csv
 
 # Evita as bibliotecas da env
 .env/
